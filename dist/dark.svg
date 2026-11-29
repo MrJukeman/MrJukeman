@@ -223,95 +223,96 @@
     opacity: 0;
   }
 }
-</style><defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path fill="none" stroke="rgba(255,255,255,0.028)" stroke-width="1" d="M 24 0 L 0 0 0 24"/></pattern>
+</style><defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path fill="none" stroke="rgba(255,255,255,0.032)" stroke-width="1" d="M 24 0 L 0 0 0 24"/></pattern>
       <radialGradient id="wallpaper-drift" cx="50%" cy="45%" r="65%">
-        <stop offset="0%" stop-color="#ffa657" stop-opacity="0.041" />
+        <stop offset="0%" stop-color="#ffa657" stop-opacity="0.052" />
         <stop offset="100%" stop-color="#a5d6ff" stop-opacity="0" />
       </radialGradient>
     <filter id="crew-glow" width="160%" height="160%" x="-30%" y="-30%"><feGaussianBlur in="SourceGraphic" result="blur" stdDeviation="1.1"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><rect width="1000" height="572" class="main-box" rx="16"/><rect width="1000" height="572" fill="url(#grid)" rx="16"/>
-      <circle cx="251" cy="127" r="417" fill="url(#wallpaper-drift)" opacity="0.016" />
-      <g class="butterflies-back" style="pointer-events:none">
-      <g class="butterfly" opacity="0.55">
+      <circle cx="420" cy="87" r="346" fill="url(#wallpaper-drift)" opacity="0.036" />
+     
+      <g class="butterfly-trails" style="pointer-events:none">
+        <g class="heart-constellation">
+          <line x1="752" y1="60" x2="780" y2="48" class="constellation-line">
+            <animate attributeName="opacity" values="0.06;0.22;0.06" dur="4.8s" repeatCount="indefinite" />
+          </line>
+          <line x1="780" y1="48" x2="804" y2="32" class="constellation-line">
+            <animate attributeName="opacity" values="0.06;0.22;0.06" dur="4.8s" begin="0.4s" repeatCount="indefinite" />
+          </line>
+          <line x1="804" y1="32" x2="818" y2="56" class="constellation-line">
+            <animate attributeName="opacity" values="0.06;0.22;0.06" dur="4.8s" begin="0.8s" repeatCount="indefinite" />
+          </line>
+          <circle cx="752" cy="60" r="1.2" class="constellation-node">
+            <animate attributeName="opacity" values="0.1;0.55;0.1" dur="4.8s" repeatCount="indefinite" />
+          </circle>
+          <circle cx="804" cy="32" r="1.2" class="constellation-node">
+            <animate attributeName="opacity" values="0.1;0.55;0.1" dur="4.8s" begin="0.4s" repeatCount="indefinite" />
+          </circle>
+          <circle cx="818" cy="56" r="1.2" class="constellation-node">
+            <animate attributeName="opacity" values="0.1;0.55;0.1" dur="4.8s" begin="0.8s" repeatCount="indefinite" />
+          </circle>
+        </g>
+      </g>
+     <g class="butterflies-back" style="pointer-events:none">
+      <g class="butterfly" opacity="0.67">
         
-        <animateMotion dur="320s" repeatCount="indefinite" path="M 733 362 C 492 304, 544 405, 328 287 C 330 277, 255 287, 261 209 C 236 368, 105 229, 92 450 C 571 347, 408 365, 831 438 C 634 441, 581 548, 158 461 C 424 294, 496 266, 540 20 C 872 38, 752 72, 898 192 C 757 19, 572 183, 434 129 C 350 134, 379 265, 64 97 C 198 270, 157 148, 490 336 C 441 381, 398 365, 310 305 C 380 166, 335 195, 496 188 C 438 147, 460 44, 515 25 C 489 104, 502 53, 447 226 C 669 64, 620 111, 866 131 C 945 177, 924 237, 898 332 C 749 295, 751 248, 779 88 C 591 172, 400 170, 264 51 C 268 299, 353 217, 457 480 C 648 186, 663 366, 894 109 C 829 142, 732 100, 695 195 C 821 186, 842 198, 917 96 C 837 296, 839 289, 781 321 C 755 364, 762 343, 733 362" rotate="auto" />
-        <g transform="scale(0.70)">
-          <ellipse cx="-5" cy="-1" rx="7" ry="9" fill="#FF6B9D" opacity="0.9">
-            <animateTransform attributeName="transform" type="rotate" values="-16 -5 -1; 18 -5 -1; -16 -5 -1" dur="0.88s" repeatCount="indefinite" />
+        <animateMotion dur="320s" repeatCount="indefinite" path="M 288 512 C 297 365, 399 466, 488 281 C 576 231, 662 174, 927 319 C 553 351, 512 225, 381 132 C 469 224, 317 189, 427 361 C 429 336, 383 375, 235 542 C 514 391, 701 332, 869 39 C 614 366, 797 350, 652 474 C 620 272, 502 238, 468 172 C 538 393, 733 256, 746 488 C 742 496, 752 496, 748 469 C 735 438, 642 372, 688 218 C 514 396, 595 429, 398 496 C 416 335, 555 349, 668 252 C 720 323, 823 436, 761 514 C 869 319, 956 322, 941 284 C 651 394, 787 233, 485 360 C 553 338, 558 422, 748 451 C 497 532, 535 406, 474 480 C 216 548, 203 544, 174 545 C 244 477, 269 548, 288 512" rotate="auto" />
+        <g transform="scale(0.82)">
+          <ellipse cx="-5" cy="-1" rx="7" ry="9" fill="#F472B6" opacity="0.9">
+            <animateTransform attributeName="transform" type="rotate" values="-16 -5 -1; 18 -5 -1; -16 -5 -1" dur="0.86s" repeatCount="indefinite" />
           </ellipse>
-          <ellipse cx="5" cy="-1" rx="7" ry="9" fill="#C44DFF" opacity="0.9">
-            <animateTransform attributeName="transform" type="rotate" values="16 5 -1; -18 5 -1; 16 5 -1" dur="0.88s" repeatCount="indefinite" />
+          <ellipse cx="5" cy="-1" rx="7" ry="9" fill="#6BFF8E" opacity="0.9">
+            <animateTransform attributeName="transform" type="rotate" values="16 5 -1; -18 5 -1; 16 5 -1" dur="0.86s" repeatCount="indefinite" />
           </ellipse>
-          <ellipse cx="-4" cy="5" rx="5" ry="6" fill="#C44DFF" opacity="0.65">
-            <animateTransform attributeName="transform" type="rotate" values="-10 -4 5; 14 -4 5; -10 -4 5" dur="0.88s" repeatCount="indefinite" />
+          <ellipse cx="-4" cy="5" rx="5" ry="6" fill="#6BFF8E" opacity="0.65">
+            <animateTransform attributeName="transform" type="rotate" values="-10 -4 5; 14 -4 5; -10 -4 5" dur="0.86s" repeatCount="indefinite" />
           </ellipse>
-          <ellipse cx="4" cy="5" rx="5" ry="6" fill="#FF6B9D" opacity="0.65">
-            <animateTransform attributeName="transform" type="rotate" values="10 4 5; -14 4 5; 10 4 5" dur="0.88s" repeatCount="indefinite" />
+          <ellipse cx="4" cy="5" rx="5" ry="6" fill="#F472B6" opacity="0.65">
+            <animateTransform attributeName="transform" type="rotate" values="10 4 5; -14 4 5; 10 4 5" dur="0.86s" repeatCount="indefinite" />
           </ellipse>
           <line x1="0" y1="-4" x2="0" y2="9" class="butterfly-body" stroke-width="1.2" stroke-linecap="round" />
-          <circle cx="0" cy="-5" r="1.6" fill="#FF6B9D" />
+          <circle cx="0" cy="-5" r="1.6" fill="#F472B6" />
         </g>
       </g>
     
-      <g class="butterfly" opacity="0.70">
-        
-        <animateMotion dur="320s" repeatCount="indefinite" path="M 149 448 C 203 424, 256 175, 444 205 C 592 18, 565 85, 798 94 C 688 235, 610 149, 534 343 C 555 294, 523 331, 497 255 C 474 375, 637 272, 577 471 C 556 208, 546 314, 366 69 C 354 70, 430 182, 538 228 C 350 304, 182 310, 146 232 C 265 232, 423 336, 504 212 C 442 190, 483 190, 424 246 C 342 351, 204 331, 210 416 C 324 253, 146 281, 157 86 C 182 132, 143 106, 186 148 C 395 413, 318 331, 612 380 C 533 387, 572 321, 540 293 C 551 284, 609 279, 700 361 C 378 349, 452 305, 25 323 C 218 292, 206 519, 321 535 C 649 423, 575 548, 709 531 C 697 531, 687 511, 681 527 C 345 483, 595 466, 304 495 C 449 281, 639 269, 818 313 C 481 284, 350 541, 149 448" rotate="auto" />
-        <g transform="scale(1.10)">
+      <g class="butterfly butterfly-nearmiss" opacity="0.44">
+        <animateMotion dur="320s" repeatCount="indefinite" path="M 688 117 C 272 407, 496 185, 108 476 C 206 273, 196 327, 194 234 C 63 245, 108 220, 69 348 C 259 230, 203 186, 319 73 C 366 207, 666 333, 705 353 C 684 284, 710 197, 713 139 C 297 271, 256 191, 102 125 C 402 18, 141 249, 439 73 C 549 98, 555 130, 722 69 C 662 375, 711 355, 456 415 C 686 308, 660 331, 956 420 C 446 483, 485 323, 37 509 C 324 300, 435 209, 524 53 C 387 336, 325 149, 377 409 C 358 407, 372 379, 360 370 C 486 343, 513 364, 782 89 C 507 290, 724 149, 428 474 C 291 471, 223 472, 211 306 C 540 315, 360 332, 639 384 C 486 284, 386 52, 192 36 C 453 18, 596 201, 784 66 C 721 129, 703 203, 817 352 C 728 154, 774 178, 715 131 C 423 309, 632 139, 272 369 C 592 187, 626 379, 817 95 C 586 125, 708 122, 329 305 C 494 154, 643 55, 688 117" rotate="auto" />
+        <g transform="scale(0.95)">
           <ellipse cx="-5" cy="-1" rx="7" ry="9" fill="#FF5757" opacity="0.9">
-            <animateTransform attributeName="transform" type="rotate" values="-16 -5 -1; 18 -5 -1; -16 -5 -1" dur="0.77s" repeatCount="indefinite" />
+            <animateTransform attributeName="transform" type="rotate" values="-16 -5 -1; 18 -5 -1; -16 -5 -1" dur="1.01s" repeatCount="indefinite" />
           </ellipse>
-          <ellipse cx="5" cy="-1" rx="7" ry="9" fill="#4DC9FF" opacity="0.9">
-            <animateTransform attributeName="transform" type="rotate" values="16 5 -1; -18 5 -1; 16 5 -1" dur="0.77s" repeatCount="indefinite" />
+          <ellipse cx="5" cy="-1" rx="7" ry="9" fill="#F472B6" opacity="0.9">
+            <animateTransform attributeName="transform" type="rotate" values="16 5 -1; -18 5 -1; 16 5 -1" dur="1.01s" repeatCount="indefinite" />
           </ellipse>
-          <ellipse cx="-4" cy="5" rx="5" ry="6" fill="#4DC9FF" opacity="0.65">
-            <animateTransform attributeName="transform" type="rotate" values="-10 -4 5; 14 -4 5; -10 -4 5" dur="0.77s" repeatCount="indefinite" />
+          <ellipse cx="-4" cy="5" rx="5" ry="6" fill="#F472B6" opacity="0.65">
+            <animateTransform attributeName="transform" type="rotate" values="-10 -4 5; 14 -4 5; -10 -4 5" dur="1.01s" repeatCount="indefinite" />
           </ellipse>
           <ellipse cx="4" cy="5" rx="5" ry="6" fill="#FF5757" opacity="0.65">
-            <animateTransform attributeName="transform" type="rotate" values="10 4 5; -14 4 5; 10 4 5" dur="0.77s" repeatCount="indefinite" />
+            <animateTransform attributeName="transform" type="rotate" values="10 4 5; -14 4 5; 10 4 5" dur="1.01s" repeatCount="indefinite" />
           </ellipse>
           <line x1="0" y1="-4" x2="0" y2="9" class="butterfly-body" stroke-width="1.2" stroke-linecap="round" />
           <circle cx="0" cy="-5" r="1.6" fill="#FF5757" />
         </g>
       </g>
     
-      <g class="butterfly" opacity="0.41">
-        
-        <animateMotion dur="320s" repeatCount="indefinite" path="M 530 182 C 536 43, 536 171, 586 24 C 666 141, 538 328, 672 514 C 572 518, 502 420, 227 202 C 273 424, 292 317, 279 513 C 681 306, 499 495, 843 215 C 770 203, 774 212, 766 171 C 410 472, 408 276, 323 508 C 298 395, 75 348, 30 144 C 342 266, 55 152, 365 86 C 381 268, 329 410, 592 473 C 711 408, 693 311, 721 303 C 412 183, 439 199, 259 334 C 256 339, 244 110, 35 134 C 399 18, 449 33, 594 92 C 523 385, 329 133, 297 493 C 502 353, 339 382, 599 312 C 583 348, 563 342, 557 340 C 432 244, 466 288, 404 236 C 273 279, 364 173, 247 188 C 118 168, 158 267, 99 323 C 129 291, 147 158, 129 147 C 214 255, 298 265, 174 532 C 507 405, 477 299, 693 126 C 547 195, 555 214, 530 182" rotate="auto" />
-        <g transform="scale(0.87)">
-          <ellipse cx="-5" cy="-1" rx="7" ry="9" fill="#C44DFF" opacity="0.9">
-            <animateTransform attributeName="transform" type="rotate" values="-16 -5 -1; 18 -5 -1; -16 -5 -1" dur="0.77s" repeatCount="indefinite" />
+      <g class="butterfly butterfly-seeker" opacity="0.48">
+        <title>seeker · one wing remembers the way home</title>
+        <animateMotion dur="320s" repeatCount="indefinite" path="M 740 388 C 709 241, 831 253, 763 98 C 399 167, 655 18, 339 192 C 507 18, 688 68, 930 43 C 505 215, 670 54, 230 184 C 277 380, 59 239, 161 543 C 333 327, 470 450, 686 184 C 745 125, 680 107, 793 89 C 786 51, 815 83, 787 26 C 720 40, 681 106, 671 102 C 726 95, 693 128, 732 139 C 282 189, 291 339, 109 432 C 653 355, 408 149, 960 168 C 828 277, 968 173, 859 393 C 901 221, 775 367, 719 132 C 509 373, 428 341, 244 464 C 460 260, 264 384, 600 138 C 807 265, 703 444, 967 530 C 976 252, 872 359, 976 104 C 661 134, 721 18, 549 154 C 764 441, 764 272, 939 475 C 559 411, 613 409, 449 528 C 473 339, 496 511, 740 388" rotate="auto" />
+        <g transform="scale(1.13)">
+          <ellipse cx="-5" cy="-1" rx="7" ry="9" fill="#FF7EB6" opacity="0.9">
+            <animateTransform attributeName="transform" type="rotate" values="-16 -5 -1; 18 -5 -1; -16 -5 -1" dur="0.89s" repeatCount="indefinite" />
           </ellipse>
-          <ellipse cx="5" cy="-1" rx="7" ry="9" fill="#6BFF8E" opacity="0.9">
-            <animateTransform attributeName="transform" type="rotate" values="16 5 -1; -18 5 -1; 16 5 -1" dur="0.77s" repeatCount="indefinite" />
+          <ellipse cx="5" cy="-1" rx="7" ry="9" fill="#FF5757" opacity="0.9">
+            <animateTransform attributeName="transform" type="rotate" values="16 5 -1; -18 5 -1; 16 5 -1" dur="0.89s" repeatCount="indefinite" />
           </ellipse>
-          <ellipse cx="-4" cy="5" rx="5" ry="6" fill="#6BFF8E" opacity="0.65">
-            <animateTransform attributeName="transform" type="rotate" values="-10 -4 5; 14 -4 5; -10 -4 5" dur="0.77s" repeatCount="indefinite" />
+          <ellipse cx="-4" cy="5" rx="5" ry="6" fill="#FF5757" opacity="0.65">
+            <animateTransform attributeName="transform" type="rotate" values="-10 -4 5; 14 -4 5; -10 -4 5" dur="0.89s" repeatCount="indefinite" />
           </ellipse>
-          <ellipse cx="4" cy="5" rx="5" ry="6" fill="#C44DFF" opacity="0.65">
-            <animateTransform attributeName="transform" type="rotate" values="10 4 5; -14 4 5; 10 4 5" dur="0.77s" repeatCount="indefinite" />
-          </ellipse>
-          <line x1="0" y1="-4" x2="0" y2="9" class="butterfly-body" stroke-width="1.2" stroke-linecap="round" />
-          <circle cx="0" cy="-5" r="1.6" fill="#C44DFF" />
-        </g>
-      </g>
-    
-      <g class="butterfly" opacity="0.59">
-        
-        <animateMotion dur="320s" repeatCount="indefinite" path="M 174 192 C 407 386, 570 143, 902 333 C 398 401, 483 141, 131 208 C 555 244, 420 93, 702 166 C 652 206, 617 166, 422 388 C 303 328, 322 179, 270 136 C 257 111, 201 111, 193 94 C 305 248, 179 330, 130 502 C 147 216, 204 416, 411 39 C 558 43, 520 161, 578 180 C 223 229, 403 208, 78 306 C 200 212, 61 162, 344 61 C 593 78, 643 18, 758 198 C 864 267, 831 262, 958 322 C 902 202, 786 230, 620 308 C 619 362, 669 427, 660 494 C 799 452, 941 369, 952 282 C 539 306, 464 337, 89 366 C 232 181, 424 337, 669 273 C 647 273, 662 281, 663 269 C 641 333, 773 413, 739 424 C 894 390, 911 466, 926 479 C 581 360, 666 410, 167 522 C 376 343, 377 439, 493 105 C 611 48, 619 92, 706 19 C 423 18, 357 19, 174 192" rotate="auto" />
-        <g transform="scale(1.17)">
-          <ellipse cx="-5" cy="-1" rx="7" ry="9" fill="#A78BFA" opacity="0.9">
-            <animateTransform attributeName="transform" type="rotate" values="-16 -5 -1; 18 -5 -1; -16 -5 -1" dur="0.97s" repeatCount="indefinite" />
-          </ellipse>
-          <ellipse cx="5" cy="-1" rx="7" ry="9" fill="#6BFF8E" opacity="0.9">
-            <animateTransform attributeName="transform" type="rotate" values="16 5 -1; -18 5 -1; 16 5 -1" dur="0.97s" repeatCount="indefinite" />
-          </ellipse>
-          <ellipse cx="-4" cy="5" rx="5" ry="6" fill="#6BFF8E" opacity="0.65">
-            <animateTransform attributeName="transform" type="rotate" values="-10 -4 5; 14 -4 5; -10 -4 5" dur="0.97s" repeatCount="indefinite" />
-          </ellipse>
-          <ellipse cx="4" cy="5" rx="5" ry="6" fill="#A78BFA" opacity="0.65">
-            <animateTransform attributeName="transform" type="rotate" values="10 4 5; -14 4 5; 10 4 5" dur="0.97s" repeatCount="indefinite" />
+          <ellipse cx="4" cy="5" rx="5" ry="6" fill="#FF7EB6" opacity="0.65">
+            <animateTransform attributeName="transform" type="rotate" values="10 4 5; -14 4 5; 10 4 5" dur="0.89s" repeatCount="indefinite" />
           </ellipse>
           <line x1="0" y1="-4" x2="0" y2="9" class="butterfly-body" stroke-width="1.2" stroke-linecap="round" />
-          <circle cx="0" cy="-5" r="1.6" fill="#A78BFA" />
+          <circle cx="0" cy="-5" r="1.6" fill="#FF7EB6" />
         </g>
       </g>
     </g> 
@@ -334,22 +335,22 @@
           </linearGradient>
         </defs>
         <rect x="538" y="50" width="310" height="18" rx="4" fill="url(#homecoming-sheen)" opacity="0">
-          <animate attributeName="opacity" values="0;0;0.65;0;0" keyTimes="0;0.9020;0.9200;0.9480;1" dur="41s" repeatCount="indefinite" />
+          <animate attributeName="opacity" values="0;0;0.65;0;0" keyTimes="0;0.9020;0.9200;0.9480;1" dur="47s" repeatCount="indefinite" />
         </rect>
         <line x1="538" y1="65" x2="538" y2="65" class="romance-strike-line" stroke="#FFD700" stroke-width="1.2" stroke-linecap="round" opacity="0">
-          <animate attributeName="x2" values="538;538;848;848;538" keyTimes="0;0.9020;0.9200;0.9480;1" dur="41s" repeatCount="indefinite" />
-          <animate attributeName="opacity" values="0;0;0.92;0;0" keyTimes="0;0.9020;0.9200;0.9480;1" dur="41s" repeatCount="indefinite" />
+          <animate attributeName="x2" values="538;538;848;848;538" keyTimes="0;0.9020;0.9200;0.9480;1" dur="47s" repeatCount="indefinite" />
+          <animate attributeName="opacity" values="0;0;0.92;0;0" keyTimes="0;0.9020;0.9200;0.9480;1" dur="47s" repeatCount="indefinite" />
         </line>
         <circle cx="538" cy="65" r="2.1" fill="#FFF4A3" opacity="0">
-          <animate attributeName="cx" values="538;538;848;848;538" keyTimes="0;0.9020;0.9200;0.9480;1" dur="41s" repeatCount="indefinite" />
-          <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.9020;0.9200;0.9480;1" dur="41s" repeatCount="indefinite" />
-          <animate attributeName="r" values="1.2;1.2;2.4;1.2;1.2" keyTimes="0;0.9020;0.9200;0.9480;1" dur="41s" repeatCount="indefinite" />
+          <animate attributeName="cx" values="538;538;848;848;538" keyTimes="0;0.9020;0.9200;0.9480;1" dur="47s" repeatCount="indefinite" />
+          <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.9020;0.9200;0.9480;1" dur="47s" repeatCount="indefinite" />
+          <animate attributeName="r" values="1.2;1.2;2.4;1.2;1.2" keyTimes="0;0.9020;0.9200;0.9480;1" dur="47s" repeatCount="indefinite" />
         </circle>
       </g>
     
         <text y="62" class="row">
           <tspan x="56" class="keyColor">Kernel</tspan>
-          <tspan x="172" class="valueColor">ARYAOS v6.2026.2568</tspan>
+          <tspan x="172" class="valueColor">ARYAOS v6.2026.2585</tspan>
           <tspan x="538" class="keyColor nav-romance">Heart.Corner</tspan>
           <tspan x="662" class="nav-romance heart-beacon">♥</tspan>
           <tspan x="675" class="nav-romance">Arya</tspan>
@@ -370,13 +371,13 @@
           <tspan x="779" class="dim">·</tspan>
           <!-- steam-uplink:start --><tspan x="791" class="valueColor">Steam </tspan><tspan class="dim">Offline</tspan><!-- steam-uplink:end -->
           <tspan x="878" class="dim">·</tspan>
-          <tspan x="890" class="dim">693638f</tspan>
+          <tspan x="890" class="dim">e44cb20</tspan>
         </text>
 
         
-      <polyline points="56,88 76,88 81,86 86,90 91,85 96,90 101,88 117,88 137,88 142,86 147,90 152,85 157,90 162,88 178,88 198,88 203,86 208,90 213,85 218,90 223,88 239,88 259,88 264,86 269,90 274,85 279,90 284,88 300,88 320,88 325,86 330,90 335,85 340,90 345,88 361,88 381,88 386,86 391,90 396,85 401,90 406,88 422,88 442,88 447,86 452,90 457,85 462,90 467,88 483,88 503,88 508,86 513,90 518,85 523,90 528,88 544,88 564,88 569,86 574,90 579,85 584,90 589,88 605,88 625,88 630,86 635,90 640,85 645,90 650,88 666,88 686,88 691,86 696,90 701,85 706,90 711,88 727,88 747,88 752,86 757,90 762,85 767,90 772,88 788,88 808,88 813,86 818,90 823,85 828,90 833,88 849,88 869,88 874,86 879,90 884,85 889,90 894,88 910,88 930,88 935,86 940,90 945,85 950,90 955,88 948,88" class="nav-heartbeat" fill="none" opacity="0.33" />
-      <circle cx="66" cy="88" r="2.2" class="nav-heartbeat-dot" opacity="0.66">
-        <animate attributeName="opacity" values="0.66;1;0.66" dur="1.6s" repeatCount="indefinite" />
+      <polyline points="56,88 76,88 81,85 86,92 91,82 96,90 101,88 117,88 137,88 142,85 147,92 152,82 157,90 162,88 178,88 198,88 203,85 208,92 213,82 218,90 223,88 239,88 259,88 264,85 269,92 274,82 279,90 284,88 300,88 320,88 325,85 330,92 335,82 340,90 345,88 361,88 381,88 386,85 391,92 396,82 401,90 406,88 422,88 442,88 447,85 452,92 457,82 462,90 467,88 483,88 503,88 508,85 513,92 518,82 523,90 528,88 544,88 564,88 569,85 574,92 579,82 584,90 589,88 605,88 625,88 630,85 635,92 640,82 645,90 650,88 666,88 686,88 691,85 696,92 701,82 706,90 711,88 727,88 747,88 752,85 757,92 762,82 767,90 772,88 788,88 808,88 813,85 818,92 823,82 828,90 833,88 849,88 869,88 874,85 879,92 884,82 889,90 894,88 910,88 930,88 935,85 940,92 945,82 950,90 955,88 948,88" class="nav-heartbeat" fill="none" opacity="0.45" />
+      <circle cx="66" cy="88" r="2.8" class="nav-heartbeat-dot" opacity="0.90">
+        <animate attributeName="opacity" values="0.90;1;0.90" dur="1.5s" repeatCount="indefinite" />
       </circle>
     
       </g>
@@ -394,9 +395,9 @@
     
       
       <text x="538" y="132" class="section-label">◈ RUNTIME</text>
-      <text y="156" class="row"><tspan x="538" class="keyColor">Clock.NPT</tspan><tspan x="662" class="valueColor">11/28/2026, 14:04:16</tspan></text>
-      <text y="178" class="row"><tspan x="538" class="keyColor">Build.Channel</tspan><tspan x="662" class="valueColor">6.2026.2568</tspan></text>
-      <text y="200" class="row"><tspan x="538" class="keyColor">Sync.Status</tspan><tspan x="662" class="valueColor">online · hash 693638f</tspan></text>
+      <text y="156" class="row"><tspan x="538" class="keyColor">Clock.NPT</tspan><tspan x="662" class="valueColor">11/29/2026, 14:16:58</tspan></text>
+      <text y="178" class="row"><tspan x="538" class="keyColor">Build.Channel</tspan><tspan x="662" class="valueColor">6.2026.2585</tspan></text>
+      <text y="200" class="row"><tspan x="538" class="keyColor">Sync.Status</tspan><tspan x="662" class="valueColor">online · hash e44cb20</tspan></text>
       <text y="222" class="row"><tspan x="538" class="keyColor">Toolkit</tspan><tspan x="662" class="valueColor">Git · Docker · Shell / Bash · Vite · …</tspan></text>
     
       
@@ -417,14 +418,14 @@
         <tspan x="810" class="keyColor">Followers</tspan><tspan x="890" class="valueColor">171</tspan><tspan class="addColor"></tspan>
       </text>
       <text y="344" class="row">
-        <tspan x="538" class="keyColor">Contrib</tspan><tspan x="662" class="valueColor">2.6K</tspan><tspan class="addColor"> (+14)</tspan>
-        <tspan x="810" class="keyColor">Pulse</tspan><tspan x="890" class="addColor">▲ 220%</tspan>
+        <tspan x="538" class="keyColor">Contrib</tspan><tspan x="662" class="valueColor">2.6K</tspan><tspan class="addColor"> (+17)</tspan>
+        <tspan x="810" class="keyColor">Pulse</tspan><tspan x="890" class="addColor">▲ 336%</tspan>
       </text>
       <text y="366" class="row">
-        <tspan x="538" class="keyColor">LOC Delta</tspan><tspan x="662" class="valueColor">1.7M</tspan><tspan class="dim"> (</tspan><tspan class="addColor">+1.2M</tspan><tspan class="dim">/</tspan><tspan class="delColor">-454.5K</tspan><tspan class="dim">)</tspan>
+        <tspan x="538" class="keyColor">LOC Delta</tspan><tspan x="662" class="valueColor">237.3K</tspan><tspan class="dim"> (</tspan><tspan class="addColor">+125K</tspan><tspan class="dim">/</tspan><tspan class="delColor">-112.3K</tspan><tspan class="dim">)</tspan>
       </text>
       <text y="366" class="row">
-        <tspan x="810" class="keyColor">Streak</tspan><tspan x="890" class="valueColor">2d</tspan><tspan class="dim"> / </tspan><tspan class="valueColor">14d</tspan>
+        <tspan x="810" class="keyColor">Streak</tspan><tspan x="890" class="valueColor">4d</tspan><tspan class="dim"> / </tspan><tspan class="valueColor">14d</tspan>
       </text>
     
      
@@ -452,31 +453,31 @@
         
           <text y="479" class="mono">
             <tspan x="56" class="keyColor">1111</tspan>
-            <tspan x="112" class="valueColor">39%</tspan>
-            <tspan x="186">HTML</tspan>
+            <tspan x="112" class="valueColor">37%</tspan>
+            <tspan x="186">Dart</tspan>
           </text>
           <rect x="148" y="471" width="28" height="5" rx="1.5" class="proc-bar-bg" />
-          <rect x="148" y="471" width="11" height="5" rx="1.5" class="proc-bar-fill">
+          <rect x="148" y="471" width="10" height="5" rx="1.5" class="proc-bar-fill">
             
           </rect>
         
           <text y="499" class="mono">
             <tspan x="56" class="keyColor">1222</tspan>
-            <tspan x="112" class="valueColor">35%</tspan>
-            <tspan x="186">Dart</tspan>
+            <tspan x="112" class="valueColor">33%</tspan>
+            <tspan x="186">PHP</tspan>
           </text>
           <rect x="148" y="491" width="28" height="5" rx="1.5" class="proc-bar-bg" />
-          <rect x="148" y="491" width="10" height="5" rx="1.5" class="proc-bar-fill">
+          <rect x="148" y="491" width="9" height="5" rx="1.5" class="proc-bar-fill">
             
           </rect>
         
           <text y="519" class="mono">
             <tspan x="56" class="keyColor">1333</tspan>
-            <tspan x="112" class="valueColor">31%</tspan>
-            <tspan x="186">PHP</tspan>
+            <tspan x="112" class="valueColor">30%</tspan>
+            <tspan x="186">HTML</tspan>
           </text>
           <rect x="148" y="511" width="28" height="5" rx="1.5" class="proc-bar-bg" />
-          <rect x="148" y="511" width="9" height="5" rx="1.5" class="proc-bar-fill">
+          <rect x="148" y="511" width="8" height="5" rx="1.5" class="proc-bar-fill">
             
           </rect>
         
@@ -493,213 +494,190 @@
         <tspan x="760">ACHIEVEMENTS</tspan>
       </text>
     <text x="372" y="467" class="dmesg">Steam API 403 for /ISteamUser/ResolveVanityURL/v0001/</text>
-    <text x="28" y="558" class="footer">build 693638f · synced 11/28/2026, 14:04:16 NPT · [0.061] golden trail … sparkle path active · <tspan class="cursor">█</tspan></text><g class="butterflies-front" style="pointer-events:none">
-      <g class="butterfly butterfly-nearmiss" opacity="0.44">
-        <animateMotion dur="320s" repeatCount="indefinite" path="M 908 255 C 697 385, 521 451, 311 527 C 271 323, 282 229, 58 23 C 27 315, 24 87, 98 437 C 532 312, 485 421, 915 218 C 783 232, 821 238, 783 288 C 869 252, 875 124, 795 84 C 732 85, 683 18, 405 50 C 638 18, 485 18, 770 67 C 700 73, 423 54, 330 63 C 668 21, 442 187, 858 245 C 819 166, 792 132, 763 73 C 529 149, 558 150, 533 216 C 385 322, 384 461, 325 505 C 378 485, 393 521, 400 539 C 704 543, 558 534, 768 271 C 585 268, 499 234, 485 299 C 442 259, 425 312, 379 229 C 717 67, 622 222, 830 153 C 904 423, 859 191, 834 539 C 401 368, 587 397, 65 75 C 382 358, 340 317, 519 440 C 796 221, 722 412, 908 255" rotate="auto" />
-        <g transform="scale(0.71)">
-          <ellipse cx="-5" cy="-1" rx="7" ry="9" fill="#A78BFA" opacity="0.9">
-            <animateTransform attributeName="transform" type="rotate" values="-16 -5 -1; 18 -5 -1; -16 -5 -1" dur="0.98s" repeatCount="indefinite" />
-          </ellipse>
-          <ellipse cx="5" cy="-1" rx="7" ry="9" fill="#4DC9FF" opacity="0.9">
-            <animateTransform attributeName="transform" type="rotate" values="16 5 -1; -18 5 -1; 16 5 -1" dur="0.98s" repeatCount="indefinite" />
-          </ellipse>
-          <ellipse cx="-4" cy="5" rx="5" ry="6" fill="#4DC9FF" opacity="0.65">
-            <animateTransform attributeName="transform" type="rotate" values="-10 -4 5; 14 -4 5; -10 -4 5" dur="0.98s" repeatCount="indefinite" />
-          </ellipse>
-          <ellipse cx="4" cy="5" rx="5" ry="6" fill="#A78BFA" opacity="0.65">
-            <animateTransform attributeName="transform" type="rotate" values="10 4 5; -14 4 5; 10 4 5" dur="0.98s" repeatCount="indefinite" />
-          </ellipse>
-          <line x1="0" y1="-4" x2="0" y2="9" class="butterfly-body" stroke-width="1.2" stroke-linecap="round" />
-          <circle cx="0" cy="-5" r="1.6" fill="#A78BFA" />
-        </g>
-      </g>
-    
-      <g class="butterfly" opacity="0.50">
+    <text x="28" y="558" class="footer">build e44cb20 · synced 11/29/2026, 14:16:58 NPT · [0.028] uplink GitHub … Live · <tspan class="cursor">█</tspan></text><g class="butterflies-front" style="pointer-events:none">
+      <g class="butterfly" opacity="0.67">
         
-        <animateMotion dur="320s" repeatCount="indefinite" path="M 305 183 C 459 308, 475 317, 820 163 C 627 170, 485 191, 426 336 C 397 283, 375 268, 298 252 C 487 181, 583 188, 776 227 C 706 353, 564 265, 423 400 C 459 124, 537 231, 497 104 C 383 256, 265 293, 223 532 C 176 336, 223 489, 278 289 C 239 341, 189 332, 213 455 C 542 487, 536 544, 871 523 C 760 522, 824 548, 700 535 C 636 158, 765 377, 853 22 C 438 268, 617 363, 151 402 C 335 313, 322 352, 243 56 C 357 58, 329 23, 727 176 C 839 177, 728 81, 839 91 C 869 134, 844 160, 875 169 C 552 442, 670 385, 255 495 C 448 456, 294 329, 528 254 C 305 335, 460 219, 208 410 C 202 356, 98 199, 207 94 C 612 82, 532 204, 820 99 C 590 283, 563 245, 305 183" rotate="auto" />
-        <g transform="scale(0.97)">
-          <ellipse cx="-5" cy="-1" rx="7" ry="9" fill="#6BFF8E" opacity="0.9">
-            <animateTransform attributeName="transform" type="rotate" values="-16 -5 -1; 18 -5 -1; -16 -5 -1" dur="0.81s" repeatCount="indefinite" />
+        <animateMotion dur="320s" repeatCount="indefinite" path="M 161 240 C 178 465, 285 374, 240 516 C 115 494, 216 491, 60 414 C 232 269, 150 319, 552 358 C 852 239, 825 256, 919 111 C 525 282, 365 109, 76 184 C 141 137, 102 101, 140 83 C 398 180, 409 322, 485 518 C 875 179, 672 130, 946 27 C 477 91, 618 114, 309 304 C 558 215, 611 107, 946 209 C 767 143, 580 146, 300 315 C 355 233, 286 258, 104 23 C 293 18, 256 115, 346 257 C 554 474, 450 225, 750 398 C 738 258, 730 205, 880 127 C 528 435, 350 317, 102 456 C 627 285, 662 351, 912 387 C 586 149, 829 235, 517 214 C 464 440, 458 443, 312 431 C 388 476, 322 409, 445 431 C 740 265, 543 494, 742 288 C 521 276, 579 410, 469 435 C 520 232, 337 157, 501 35 C 541 39, 596 48, 766 209 C 897 499, 665 464, 841 522 C 560 368, 492 198, 272 57 C 430 314, 424 326, 699 462 C 357 406, 385 442, 239 502 C 140 363, 289 279, 161 240" rotate="auto" />
+        <g transform="scale(0.95)">
+          <ellipse cx="-5" cy="-1" rx="7" ry="9" fill="#FFE66D" opacity="0.9">
+            <animateTransform attributeName="transform" type="rotate" values="-16 -5 -1; 18 -5 -1; -16 -5 -1" dur="0.73s" repeatCount="indefinite" />
           </ellipse>
-          <ellipse cx="5" cy="-1" rx="7" ry="9" fill="#A78BFA" opacity="0.9">
-            <animateTransform attributeName="transform" type="rotate" values="16 5 -1; -18 5 -1; 16 5 -1" dur="0.81s" repeatCount="indefinite" />
+          <ellipse cx="5" cy="-1" rx="7" ry="9" fill="#F472B6" opacity="0.9">
+            <animateTransform attributeName="transform" type="rotate" values="16 5 -1; -18 5 -1; 16 5 -1" dur="0.73s" repeatCount="indefinite" />
           </ellipse>
-          <ellipse cx="-4" cy="5" rx="5" ry="6" fill="#A78BFA" opacity="0.65">
-            <animateTransform attributeName="transform" type="rotate" values="-10 -4 5; 14 -4 5; -10 -4 5" dur="0.81s" repeatCount="indefinite" />
+          <ellipse cx="-4" cy="5" rx="5" ry="6" fill="#F472B6" opacity="0.65">
+            <animateTransform attributeName="transform" type="rotate" values="-10 -4 5; 14 -4 5; -10 -4 5" dur="0.73s" repeatCount="indefinite" />
           </ellipse>
-          <ellipse cx="4" cy="5" rx="5" ry="6" fill="#6BFF8E" opacity="0.65">
-            <animateTransform attributeName="transform" type="rotate" values="10 4 5; -14 4 5; 10 4 5" dur="0.81s" repeatCount="indefinite" />
+          <ellipse cx="4" cy="5" rx="5" ry="6" fill="#FFE66D" opacity="0.65">
+            <animateTransform attributeName="transform" type="rotate" values="10 4 5; -14 4 5; 10 4 5" dur="0.73s" repeatCount="indefinite" />
           </ellipse>
           <line x1="0" y1="-4" x2="0" y2="9" class="butterfly-body" stroke-width="1.2" stroke-linecap="round" />
-          <circle cx="0" cy="-5" r="1.6" fill="#6BFF8E" />
+          <circle cx="0" cy="-5" r="1.6" fill="#FFE66D" />
         </g>
       </g>
     
-      <g class="butterfly butterfly-seeker" opacity="0.68">
-        <title>seeker · one wing remembers the way home</title>
-        <animateMotion dur="320s" repeatCount="indefinite" path="M 28 79 C 24 107, 32 196, 232 371 C 165 319, 286 308, 362 101 C 700 372, 631 223, 742 356 C 259 376, 315 340, 81 409 C 520 278, 638 280, 947 129 C 644 203, 516 18, 355 35 C 476 43, 535 256, 493 283 C 522 325, 751 208, 792 165 C 813 216, 699 274, 659 368 C 637 329, 769 115, 788 109 C 793 153, 873 125, 888 401 C 828 325, 560 118, 461 115 C 256 86, 284 221, 56 52 C 482 212, 510 156, 882 542 C 496 548, 579 527, 251 517 C 267 405, 161 274, 106 180 C 80 274, 179 473, 108 529 C 485 330, 487 377, 958 434 C 905 178, 840 422, 820 163 C 789 146, 808 143, 781 154 C 780 186, 774 163, 777 193 C 789 194, 818 273, 932 314 C 937 258, 922 296, 923 255 C 844 143, 931 280, 731 104 C 520 295, 389 115, 289 362 C 238 522, 261 451, 333 537 C 643 373, 546 341, 873 66 C 581 183, 448 174, 208 359 C 586 342, 411 85, 832 118 C 741 82, 776 156, 715 98 C 383 114, 434 25, 28 79" rotate="auto" />
-        <g transform="scale(0.85)">
-          <ellipse cx="-5" cy="-1" rx="7" ry="9" fill="#FF7EB6" opacity="0.9">
-            <animateTransform attributeName="transform" type="rotate" values="-16 -5 -1; 18 -5 -1; -16 -5 -1" dur="0.80s" repeatCount="indefinite" />
+      <g class="butterfly" opacity="0.72">
+        
+        <animateMotion dur="320s" repeatCount="indefinite" path="M 592 250 C 564 210, 543 271, 510 221 C 642 240, 603 162, 898 38 C 767 27, 668 69, 363 128 C 285 93, 292 170, 204 110 C 461 361, 607 307, 957 508 C 840 353, 754 263, 589 148 C 571 430, 504 431, 635 501 C 716 441, 713 409, 879 426 C 421 374, 475 459, 148 470 C 565 184, 489 371, 811 189 C 712 192, 433 356, 356 307 C 294 261, 301 242, 236 204 C 607 421, 703 274, 882 420 C 808 199, 568 350, 546 202 C 483 282, 560 328, 495 439 C 422 374, 459 402, 339 437 C 428 363, 441 409, 821 260 C 609 424, 762 427, 543 347 C 743 219, 712 129, 734 23 C 428 31, 352 183, 229 241 C 452 505, 234 301, 395 505 C 553 443, 579 332, 584 265 C 337 57, 479 253, 265 28 C 66 382, 353 163, 165 501 C 419 359, 358 281, 592 250" rotate="auto" />
+        <g transform="scale(0.86)">
+          <ellipse cx="-5" cy="-1" rx="7" ry="9" fill="#4DC9FF" opacity="0.9">
+            <animateTransform attributeName="transform" type="rotate" values="-16 -5 -1; 18 -5 -1; -16 -5 -1" dur="1.18s" repeatCount="indefinite" />
           </ellipse>
-          <ellipse cx="5" cy="-1" rx="7" ry="9" fill="#6BFF8E" opacity="0.9">
-            <animateTransform attributeName="transform" type="rotate" values="16 5 -1; -18 5 -1; 16 5 -1" dur="0.80s" repeatCount="indefinite" />
+          <ellipse cx="5" cy="-1" rx="7" ry="9" fill="#C44DFF" opacity="0.9">
+            <animateTransform attributeName="transform" type="rotate" values="16 5 -1; -18 5 -1; 16 5 -1" dur="1.18s" repeatCount="indefinite" />
           </ellipse>
-          <ellipse cx="-4" cy="5" rx="5" ry="6" fill="#6BFF8E" opacity="0.65">
-            <animateTransform attributeName="transform" type="rotate" values="-10 -4 5; 14 -4 5; -10 -4 5" dur="0.80s" repeatCount="indefinite" />
+          <ellipse cx="-4" cy="5" rx="5" ry="6" fill="#C44DFF" opacity="0.65">
+            <animateTransform attributeName="transform" type="rotate" values="-10 -4 5; 14 -4 5; -10 -4 5" dur="1.18s" repeatCount="indefinite" />
           </ellipse>
-          <ellipse cx="4" cy="5" rx="5" ry="6" fill="#FF7EB6" opacity="0.65">
-            <animateTransform attributeName="transform" type="rotate" values="10 4 5; -14 4 5; 10 4 5" dur="0.80s" repeatCount="indefinite" />
+          <ellipse cx="4" cy="5" rx="5" ry="6" fill="#4DC9FF" opacity="0.65">
+            <animateTransform attributeName="transform" type="rotate" values="10 4 5; -14 4 5; 10 4 5" dur="1.18s" repeatCount="indefinite" />
           </ellipse>
           <line x1="0" y1="-4" x2="0" y2="9" class="butterfly-body" stroke-width="1.2" stroke-linecap="round" />
-          <circle cx="0" cy="-5" r="1.6" fill="#FF7EB6" />
+          <circle cx="0" cy="-5" r="1.6" fill="#4DC9FF" />
+        </g>
+      </g>
+    
+      <g class="butterfly" opacity="0.38">
+        
+        <animateMotion dur="320s" repeatCount="indefinite" path="M 815 377 C 818 385, 779 450, 846 501 C 581 535, 760 396, 561 289 C 592 313, 692 242, 793 332 C 572 392, 693 392, 515 423 C 778 236, 527 393, 837 49 C 821 131, 852 104, 804 159 C 599 244, 576 229, 453 465 C 356 104, 357 113, 467 60 C 451 447, 360 425, 488 548 C 204 415, 266 162, 181 34 C 239 209, 242 145, 104 256 C 142 346, 143 416, 485 257 C 468 357, 414 291, 333 316 C 642 247, 565 331, 824 188 C 842 240, 846 210, 904 234 C 663 317, 557 265, 300 224 C 445 358, 366 240, 432 435 C 533 206, 430 108, 341 26 C 595 175, 529 164, 815 377" rotate="auto" />
+        <g transform="scale(1.16)">
+          <ellipse cx="-5" cy="-1" rx="7" ry="9" fill="#F472B6" opacity="0.9">
+            <animateTransform attributeName="transform" type="rotate" values="-16 -5 -1; 18 -5 -1; -16 -5 -1" dur="1.00s" repeatCount="indefinite" />
+          </ellipse>
+          <ellipse cx="5" cy="-1" rx="7" ry="9" fill="#FFE66D" opacity="0.9">
+            <animateTransform attributeName="transform" type="rotate" values="16 5 -1; -18 5 -1; 16 5 -1" dur="1.00s" repeatCount="indefinite" />
+          </ellipse>
+          <ellipse cx="-4" cy="5" rx="5" ry="6" fill="#FFE66D" opacity="0.65">
+            <animateTransform attributeName="transform" type="rotate" values="-10 -4 5; 14 -4 5; -10 -4 5" dur="1.00s" repeatCount="indefinite" />
+          </ellipse>
+          <ellipse cx="4" cy="5" rx="5" ry="6" fill="#F472B6" opacity="0.65">
+            <animateTransform attributeName="transform" type="rotate" values="10 4 5; -14 4 5; 10 4 5" dur="1.00s" repeatCount="indefinite" />
+          </ellipse>
+          <line x1="0" y1="-4" x2="0" y2="9" class="butterfly-body" stroke-width="1.2" stroke-linecap="round" />
+          <circle cx="0" cy="-5" r="1.6" fill="#F472B6" />
         </g>
       </g>
     
       <g class="butterfly butterfly-arya">
         <title>she always finds her way back</title>
-        <animateMotion dur="41s" repeatCount="indefinite" path="M 219 596 C 299 476, 585 221, 740 68 C 770 38, 800 48, 780 48" rotate="auto" />
+        <animateMotion dur="47s" repeatCount="indefinite" path="M 153 553 C 233 433, 563 222, 740 68 C 770 38, 800 48, 780 48" rotate="auto" />
         <g transform="scale(1.42)">
           <circle cx="0" cy="0" r="13" class="butterfly-arya-glow" />
           <ellipse cx="-5" cy="-1" rx="7" ry="9" fill="#FF7EB6" opacity="0.95">
-            <animateTransform attributeName="transform" type="rotate" values="-16 -5 -1; 18 -5 -1; -16 -5 -1" dur="0.89s" repeatCount="indefinite" />
+            <animateTransform attributeName="transform" type="rotate" values="-16 -5 -1; 18 -5 -1; -16 -5 -1" dur="0.99s" repeatCount="indefinite" />
           </ellipse>
           <ellipse cx="5" cy="-1" rx="7" ry="9" fill="#F0A6C8" opacity="0.95">
-            <animateTransform attributeName="transform" type="rotate" values="16 5 -1; -18 5 -1; 16 5 -1" dur="0.89s" repeatCount="indefinite" />
+            <animateTransform attributeName="transform" type="rotate" values="16 5 -1; -18 5 -1; 16 5 -1" dur="0.99s" repeatCount="indefinite" />
           </ellipse>
           <ellipse cx="-4" cy="5" rx="5" ry="6" fill="#F0A6C8" opacity="0.72">
-            <animateTransform attributeName="transform" type="rotate" values="-10 -4 5; 14 -4 5; -10 -4 5" dur="0.89s" repeatCount="indefinite" />
+            <animateTransform attributeName="transform" type="rotate" values="-10 -4 5; 14 -4 5; -10 -4 5" dur="0.99s" repeatCount="indefinite" />
           </ellipse>
           <ellipse cx="4" cy="5" rx="5" ry="6" fill="#FF7EB6" opacity="0.72">
-            <animateTransform attributeName="transform" type="rotate" values="10 4 5; -14 4 5; 10 4 5" dur="0.89s" repeatCount="indefinite" />
+            <animateTransform attributeName="transform" type="rotate" values="10 4 5; -14 4 5; 10 4 5" dur="0.99s" repeatCount="indefinite" />
           </ellipse>
           <line x1="0" y1="-4" x2="0" y2="9" class="butterfly-body butterfly-arya-body" stroke-width="1.2" stroke-linecap="round" />
           <circle cx="0" cy="-5" r="1.6" fill="#FF7EB6" />
           <g class="arya-tail-sparkles">
-        <circle cx="-3.0" cy="9.9" r="0.5" fill="#FFF4A3" opacity="0" class="arya-tail-sparkle">
-          <animate attributeName="opacity" values="0;0.90;0.13;0.59;0" keyTimes="0;0.18;0.42;0.68;1" dur="1.34s" repeatCount="indefinite" begin="1.65s" />
-          <animate attributeName="r" values="0.5;1.9;0.4;0.2" keyTimes="0;0.3;0.62;1" dur="1.34s" repeatCount="indefinite" begin="1.65s" />
-          <animateTransform attributeName="transform" type="translate" values="0,0; -0.1,10.9; -0.2,22.9" keyTimes="0;0.4;1" dur="1.34s" repeatCount="indefinite" begin="1.65s" />
+        <circle cx="-1.0" cy="9.6" r="0.4" fill="#FFD700" opacity="0" class="arya-tail-sparkle">
+          <animate attributeName="opacity" values="0;0.93;0.37;0.75;0" keyTimes="0;0.18;0.42;0.68;1" dur="2.96s" repeatCount="indefinite" begin="0.26s" />
+          <animate attributeName="r" values="0.4;1.4;0.3;0.2" keyTimes="0;0.3;0.62;1" dur="2.96s" repeatCount="indefinite" begin="0.26s" />
+          <animateTransform attributeName="transform" type="translate" values="0,0; -0.5,10.0; -1.6,18.6" keyTimes="0;0.4;1" dur="2.96s" repeatCount="indefinite" begin="0.26s" />
+        </circle>
+      
+        <circle cx="1.6" cy="12.5" r="0.7" fill="#FFF4A3" opacity="0" class="arya-tail-sparkle">
+          <animate attributeName="opacity" values="0;0.90;0.36;0.79;0" keyTimes="0;0.18;0.42;0.68;1" dur="2.08s" repeatCount="indefinite" begin="2.72s" />
+          <animate attributeName="r" values="0.7;1.5;0.5;0.2" keyTimes="0;0.3;0.62;1" dur="2.08s" repeatCount="indefinite" begin="2.72s" />
+          <animateTransform attributeName="transform" type="translate" values="0,0; -1.5,8.7; -3.3,20.2" keyTimes="0;0.4;1" dur="2.08s" repeatCount="indefinite" begin="2.72s" />
+        </circle>
+      
+        <circle cx="1.4" cy="13.5" r="0.4" fill="#FFD700" opacity="0" class="arya-tail-sparkle">
+          <animate attributeName="opacity" values="0;0.78;0.15;0.48;0" keyTimes="0;0.18;0.42;0.68;1" dur="2.68s" repeatCount="indefinite" begin="2.99s" />
+          <animate attributeName="r" values="0.4;1.9;0.3;0.2" keyTimes="0;0.3;0.62;1" dur="2.68s" repeatCount="indefinite" begin="2.99s" />
+          <animateTransform attributeName="transform" type="translate" values="0,0; 0.6,6.1; 1.9,12.3" keyTimes="0;0.4;1" dur="2.68s" repeatCount="indefinite" begin="2.99s" />
+        </circle>
+      
+        <circle cx="1.2" cy="12.6" r="0.6" fill="#FFD700" opacity="0" class="arya-tail-sparkle">
+          <animate attributeName="opacity" values="0;0.92;0.32;0.78;0" keyTimes="0;0.18;0.42;0.68;1" dur="1.72s" repeatCount="indefinite" begin="0.10s" />
+          <animate attributeName="r" values="0.6;1.5;0.5;0.2" keyTimes="0;0.3;0.62;1" dur="1.72s" repeatCount="indefinite" begin="0.10s" />
+          <animateTransform attributeName="transform" type="translate" values="0,0; 2.9,6.0; 7.2,16.4" keyTimes="0;0.4;1" dur="1.72s" repeatCount="indefinite" begin="0.10s" />
+        </circle>
+      
+        <circle cx="-1.3" cy="10.8" r="0.5" fill="#FFD700" opacity="0" class="arya-tail-sparkle">
+          <animate attributeName="opacity" values="0;1.00;0.13;0.80;0" keyTimes="0;0.18;0.42;0.68;1" dur="3.38s" repeatCount="indefinite" begin="1.02s" />
+          <animate attributeName="r" values="0.5;1.1;0.4;0.2" keyTimes="0;0.3;0.62;1" dur="3.38s" repeatCount="indefinite" begin="1.02s" />
+          <animateTransform attributeName="transform" type="translate" values="0,0; -0.9,7.0; -1.8,15.1" keyTimes="0;0.4;1" dur="3.38s" repeatCount="indefinite" begin="1.02s" />
         </circle>
       
       <g opacity="0" class="arya-tail-sparkle arya-tail-star">
-        <animate attributeName="opacity" values="0;0.80;0.25;0" keyTimes="0;0.25;0.55;1" dur="2.21s" repeatCount="indefinite" begin="1.99s" />
-        <animateTransform attributeName="transform" type="translate" values="-1.4,13.4; 0.8,22.2; 3.0,38.4" keyTimes="0;0.4;1" dur="2.21s" repeatCount="indefinite" begin="1.99s" />
+        <animate attributeName="opacity" values="0;0.92;0.31;0" keyTimes="0;0.25;0.55;1" dur="2.69s" repeatCount="indefinite" begin="1.04s" />
+        <animateTransform attributeName="transform" type="translate" values="2.2,10.1; 7.8,17.1; 14.1,25.0" keyTimes="0;0.4;1" dur="2.69s" repeatCount="indefinite" begin="1.04s" />
         <g>
-          <line x1="-1.6" y1="0" x2="1.6" y2="0" stroke="#FFD700" stroke-width="0.7" stroke-linecap="round" />
-          <line x1="0" y1="-1.6" x2="0" y2="1.6" stroke="#FFD700" stroke-width="0.7" stroke-linecap="round" />
+          <line x1="-1.5" y1="0" x2="1.5" y2="0" stroke="#FFD700" stroke-width="0.7" stroke-linecap="round" />
+          <line x1="0" y1="-1.5" x2="0" y2="1.5" stroke="#FFD700" stroke-width="0.7" stroke-linecap="round" />
           <line x1="-1.0" y1="-1.0" x2="1.0" y2="1.0" stroke="#FFD700" stroke-width="0.5" stroke-linecap="round" />
           <line x1="-1.0" y1="1.0" x2="1.0" y2="-1.0" stroke="#FFD700" stroke-width="0.5" stroke-linecap="round" />
-          <animateTransform attributeName="transform" type="rotate" values="0;90;272" keyTimes="0;0.5;1" dur="2.21s" repeatCount="indefinite" begin="1.99s" />
+          <animateTransform attributeName="transform" type="rotate" values="0;108;196" keyTimes="0;0.5;1" dur="2.69s" repeatCount="indefinite" begin="1.04s" />
         </g>
       </g>
     
-        <circle cx="-1.3" cy="12.2" r="0.7" fill="#FFD700" opacity="0" class="arya-tail-sparkle">
-          <animate attributeName="opacity" values="0;0.98;0.32;0.58;0" keyTimes="0;0.18;0.42;0.68;1" dur="2.91s" repeatCount="indefinite" begin="1.84s" />
-          <animate attributeName="r" values="0.7;1.4;0.6;0.2" keyTimes="0;0.3;0.62;1" dur="2.91s" repeatCount="indefinite" begin="1.84s" />
-          <animateTransform attributeName="transform" type="translate" values="0,0; -4.7,4.4; -12.0,9.4" keyTimes="0;0.4;1" dur="2.91s" repeatCount="indefinite" begin="1.84s" />
+        <circle cx="1.9" cy="11.3" r="0.6" fill="#FFD700" opacity="0" class="arya-tail-sparkle">
+          <animate attributeName="opacity" values="0;0.92;0.31;0.48;0" keyTimes="0;0.18;0.42;0.68;1" dur="2.41s" repeatCount="indefinite" begin="0.50s" />
+          <animate attributeName="r" values="0.6;1.4;0.5;0.2" keyTimes="0;0.3;0.62;1" dur="2.41s" repeatCount="indefinite" begin="0.50s" />
+          <animateTransform attributeName="transform" type="translate" values="0,0; 2.8,8.4; 9.4,16.9" keyTimes="0;0.4;1" dur="2.41s" repeatCount="indefinite" begin="0.50s" />
         </circle>
       
-        <circle cx="-2.1" cy="13.4" r="0.4" fill="#FFD700" opacity="0" class="arya-tail-sparkle">
-          <animate attributeName="opacity" values="0;0.74;0.36;0.75;0" keyTimes="0;0.18;0.42;0.68;1" dur="3.36s" repeatCount="indefinite" begin="0.06s" />
-          <animate attributeName="r" values="0.4;1.4;0.3;0.2" keyTimes="0;0.3;0.62;1" dur="3.36s" repeatCount="indefinite" begin="0.06s" />
-          <animateTransform attributeName="transform" type="translate" values="0,0; 2.4,11.0; 5.7,24.8" keyTimes="0;0.4;1" dur="3.36s" repeatCount="indefinite" begin="0.06s" />
+        <circle cx="-2.2" cy="11.0" r="0.6" fill="#FFF4A3" opacity="0" class="arya-tail-sparkle">
+          <animate attributeName="opacity" values="0;0.80;0.27;0.47;0" keyTimes="0;0.18;0.42;0.68;1" dur="3.13s" repeatCount="indefinite" begin="1.67s" />
+          <animate attributeName="r" values="0.6;1.4;0.5;0.2" keyTimes="0;0.3;0.62;1" dur="3.13s" repeatCount="indefinite" begin="1.67s" />
+          <animateTransform attributeName="transform" type="translate" values="0,0; -3.0,7.4; -11.0,14.2" keyTimes="0;0.4;1" dur="3.13s" repeatCount="indefinite" begin="1.67s" />
         </circle>
       
-        <circle cx="-2.1" cy="10.6" r="0.7" fill="#FFD700" opacity="0" class="arya-tail-sparkle">
-          <animate attributeName="opacity" values="0;0.99;0.19;0.56;0" keyTimes="0;0.18;0.42;0.68;1" dur="2.82s" repeatCount="indefinite" begin="1.59s" />
-          <animate attributeName="r" values="0.7;1.8;0.6;0.2" keyTimes="0;0.3;0.62;1" dur="2.82s" repeatCount="indefinite" begin="1.59s" />
-          <animateTransform attributeName="transform" type="translate" values="0,0; 2.7,8.6; 6.1,21.7" keyTimes="0;0.4;1" dur="2.82s" repeatCount="indefinite" begin="1.59s" />
+        <circle cx="1.7" cy="12.0" r="0.7" fill="#FFF4A3" opacity="0" class="arya-tail-sparkle">
+          <animate attributeName="opacity" values="0;0.74;0.32;0.58;0" keyTimes="0;0.18;0.42;0.68;1" dur="2.64s" repeatCount="indefinite" begin="1.95s" />
+          <animate attributeName="r" values="0.7;1.5;0.5;0.2" keyTimes="0;0.3;0.62;1" dur="2.64s" repeatCount="indefinite" begin="1.95s" />
+          <animateTransform attributeName="transform" type="translate" values="0,0; -1.5,7.1; -4.9,17.8" keyTimes="0;0.4;1" dur="2.64s" repeatCount="indefinite" begin="1.95s" />
         </circle>
       
-        <circle cx="-1.8" cy="12.2" r="0.7" fill="#FFD700" opacity="0" class="arya-tail-sparkle">
-          <animate attributeName="opacity" values="0;0.75;0.20;0.82;0" keyTimes="0;0.18;0.42;0.68;1" dur="1.98s" repeatCount="indefinite" begin="2.59s" />
-          <animate attributeName="r" values="0.7;1.6;0.6;0.2" keyTimes="0;0.3;0.62;1" dur="1.98s" repeatCount="indefinite" begin="2.59s" />
-          <animateTransform attributeName="transform" type="translate" values="0,0; 3.3,8.2; 11.7,22.7" keyTimes="0;0.4;1" dur="1.98s" repeatCount="indefinite" begin="2.59s" />
-        </circle>
-      
-        <circle cx="0.6" cy="12.2" r="0.6" fill="#FFD700" opacity="0" class="arya-tail-sparkle">
-          <animate attributeName="opacity" values="0;0.93;0.28;0.76;0" keyTimes="0;0.18;0.42;0.68;1" dur="2.61s" repeatCount="indefinite" begin="0.69s" />
-          <animate attributeName="r" values="0.6;1.1;0.5;0.2" keyTimes="0;0.3;0.62;1" dur="2.61s" repeatCount="indefinite" begin="0.69s" />
-          <animateTransform attributeName="transform" type="translate" values="0,0; 3.7,9.4; 8.6,25.0" keyTimes="0;0.4;1" dur="2.61s" repeatCount="indefinite" begin="0.69s" />
-        </circle>
-      
-        <circle cx="-0.9" cy="9.8" r="0.5" fill="#FFD700" opacity="0" class="arya-tail-sparkle">
-          <animate attributeName="opacity" values="0;0.71;0.39;0.58;0" keyTimes="0;0.18;0.42;0.68;1" dur="1.92s" repeatCount="indefinite" begin="0.76s" />
-          <animate attributeName="r" values="0.5;1.5;0.4;0.2" keyTimes="0;0.3;0.62;1" dur="1.92s" repeatCount="indefinite" begin="0.76s" />
-          <animateTransform attributeName="transform" type="translate" values="0,0; 2.3,6.7; 4.6,15.2" keyTimes="0;0.4;1" dur="1.92s" repeatCount="indefinite" begin="0.76s" />
-        </circle>
-      
-        <circle cx="2.9" cy="10.0" r="0.6" fill="#FFD700" opacity="0" class="arya-tail-sparkle">
-          <animate attributeName="opacity" values="0;0.99;0.31;0.60;0" keyTimes="0;0.18;0.42;0.68;1" dur="1.43s" repeatCount="indefinite" begin="2.02s" />
-          <animate attributeName="r" values="0.6;2.0;0.5;0.2" keyTimes="0;0.3;0.62;1" dur="1.43s" repeatCount="indefinite" begin="2.02s" />
-          <animateTransform attributeName="transform" type="translate" values="0,0; 4.3,10.3; 13.3,21.6" keyTimes="0;0.4;1" dur="1.43s" repeatCount="indefinite" begin="2.02s" />
-        </circle>
-      
-        <circle cx="-2.4" cy="13.0" r="0.5" fill="#FFF4A3" opacity="0" class="arya-tail-sparkle">
-          <animate attributeName="opacity" values="0;0.73;0.17;0.67;0" keyTimes="0;0.18;0.42;0.68;1" dur="1.77s" repeatCount="indefinite" begin="2.11s" />
-          <animate attributeName="r" values="0.5;1.7;0.4;0.2" keyTimes="0;0.3;0.62;1" dur="1.77s" repeatCount="indefinite" begin="2.11s" />
-          <animateTransform attributeName="transform" type="translate" values="0,0; 2.9,12.3; 9.2,25.9" keyTimes="0;0.4;1" dur="1.77s" repeatCount="indefinite" begin="2.11s" />
+        <circle cx="-2.7" cy="10.6" r="0.5" fill="#FFF4A3" opacity="0" class="arya-tail-sparkle">
+          <animate attributeName="opacity" values="0;0.78;0.21;0.68;0" keyTimes="0;0.18;0.42;0.68;1" dur="3.35s" repeatCount="indefinite" begin="1.19s" />
+          <animate attributeName="r" values="0.5;1.8;0.4;0.2" keyTimes="0;0.3;0.62;1" dur="3.35s" repeatCount="indefinite" begin="1.19s" />
+          <animateTransform attributeName="transform" type="translate" values="0,0; 1.1,6.5; 2.1,17.0" keyTimes="0;0.4;1" dur="3.35s" repeatCount="indefinite" begin="1.19s" />
         </circle>
       
       <g opacity="0" class="arya-tail-sparkle arya-tail-star">
-        <animate attributeName="opacity" values="0;0.81;0.16;0" keyTimes="0;0.25;0.55;1" dur="3.25s" repeatCount="indefinite" begin="2.36s" />
-        <animateTransform attributeName="transform" type="translate" values="1.1,9.7; -1.2,18.1; -6.9,31.5" keyTimes="0;0.4;1" dur="3.25s" repeatCount="indefinite" begin="2.36s" />
+        <animate attributeName="opacity" values="0;0.80;0.19;0" keyTimes="0;0.25;0.55;1" dur="2.94s" repeatCount="indefinite" begin="0.94s" />
+        <animateTransform attributeName="transform" type="translate" values="-0.8,10.8; -4.3,20.1; -11.3,34.3" keyTimes="0;0.4;1" dur="2.94s" repeatCount="indefinite" begin="0.94s" />
         <g>
-          <line x1="-1" y1="0" x2="1.0" y2="0" stroke="#FFD700" stroke-width="0.7" stroke-linecap="round" />
-          <line x1="0" y1="-1" x2="0" y2="1.0" stroke="#FFD700" stroke-width="0.7" stroke-linecap="round" />
-          <line x1="-0.7" y1="-0.7" x2="0.7" y2="0.7" stroke="#FFD700" stroke-width="0.5" stroke-linecap="round" />
-          <line x1="-0.7" y1="0.7" x2="0.7" y2="-0.7" stroke="#FFD700" stroke-width="0.5" stroke-linecap="round" />
-          <animateTransform attributeName="transform" type="rotate" values="0;71;268" keyTimes="0;0.5;1" dur="3.25s" repeatCount="indefinite" begin="2.36s" />
+          <line x1="-1.2" y1="0" x2="1.2" y2="0" stroke="#FFD700" stroke-width="0.7" stroke-linecap="round" />
+          <line x1="0" y1="-1.2" x2="0" y2="1.2" stroke="#FFD700" stroke-width="0.7" stroke-linecap="round" />
+          <line x1="-0.8" y1="-0.8" x2="0.8" y2="0.8" stroke="#FFD700" stroke-width="0.5" stroke-linecap="round" />
+          <line x1="-0.8" y1="0.8" x2="0.8" y2="-0.8" stroke="#FFD700" stroke-width="0.5" stroke-linecap="round" />
+          <animateTransform attributeName="transform" type="rotate" values="0;52;280" keyTimes="0;0.5;1" dur="2.94s" repeatCount="indefinite" begin="0.94s" />
         </g>
       </g>
     
-        <circle cx="0.7" cy="11.9" r="0.4" fill="#FFD700" opacity="0" class="arya-tail-sparkle">
-          <animate attributeName="opacity" values="0;0.76;0.26;0.77;0" keyTimes="0;0.18;0.42;0.68;1" dur="3.31s" repeatCount="indefinite" begin="0.78s" />
-          <animate attributeName="r" values="0.4;1.2;0.3;0.2" keyTimes="0;0.3;0.62;1" dur="3.31s" repeatCount="indefinite" begin="0.78s" />
-          <animateTransform attributeName="transform" type="translate" values="0,0; -4.2,9.5; -12.6,26.0" keyTimes="0;0.4;1" dur="3.31s" repeatCount="indefinite" begin="0.78s" />
+        <circle cx="-0.8" cy="12.8" r="0.6" fill="#FFD700" opacity="0" class="arya-tail-sparkle">
+          <animate attributeName="opacity" values="0;0.86;0.23;0.82;0" keyTimes="0;0.18;0.42;0.68;1" dur="1.86s" repeatCount="indefinite" begin="1.78s" />
+          <animate attributeName="r" values="0.6;1.1;0.5;0.2" keyTimes="0;0.3;0.62;1" dur="1.86s" repeatCount="indefinite" begin="1.78s" />
+          <animateTransform attributeName="transform" type="translate" values="0,0; -0.2,8.2; -0.5,17.9" keyTimes="0;0.4;1" dur="1.86s" repeatCount="indefinite" begin="1.78s" />
         </circle>
       
-        <circle cx="-1.2" cy="11.0" r="0.6" fill="#FFF4A3" opacity="0" class="arya-tail-sparkle">
-          <animate attributeName="opacity" values="0;1.00;0.18;0.65;0" keyTimes="0;0.18;0.42;0.68;1" dur="1.72s" repeatCount="indefinite" begin="0.90s" />
-          <animate attributeName="r" values="0.6;1.7;0.4;0.2" keyTimes="0;0.3;0.62;1" dur="1.72s" repeatCount="indefinite" begin="0.90s" />
-          <animateTransform attributeName="transform" type="translate" values="0,0; 0.6,8.6; 1.3,16.6" keyTimes="0;0.4;1" dur="1.72s" repeatCount="indefinite" begin="0.90s" />
+        <circle cx="2.4" cy="12.8" r="0.7" fill="#FFD700" opacity="0" class="arya-tail-sparkle">
+          <animate attributeName="opacity" values="0;1.00;0.13;0.70;0" keyTimes="0;0.18;0.42;0.68;1" dur="2.62s" repeatCount="indefinite" begin="2.10s" />
+          <animate attributeName="r" values="0.7;1.3;0.6;0.2" keyTimes="0;0.3;0.62;1" dur="2.62s" repeatCount="indefinite" begin="2.10s" />
+          <animateTransform attributeName="transform" type="translate" values="0,0; 1.7,7.2; 3.8,20.3" keyTimes="0;0.4;1" dur="2.62s" repeatCount="indefinite" begin="2.10s" />
         </circle>
       
-      <g opacity="0" class="arya-tail-sparkle arya-tail-star">
-        <animate attributeName="opacity" values="0;0.72;0.11;0" keyTimes="0;0.25;0.55;1" dur="1.42s" repeatCount="indefinite" begin="2.49s" />
-        <animateTransform attributeName="transform" type="translate" values="-2.0,12.3; 1.3,19.8; 8.5,27.3" keyTimes="0;0.4;1" dur="1.42s" repeatCount="indefinite" begin="2.49s" />
-        <g>
-          <line x1="-1" y1="0" x2="1.0" y2="0" stroke="#FFD700" stroke-width="0.7" stroke-linecap="round" />
-          <line x1="0" y1="-1" x2="0" y2="1.0" stroke="#FFD700" stroke-width="0.7" stroke-linecap="round" />
-          <line x1="-0.7" y1="-0.7" x2="0.7" y2="0.7" stroke="#FFD700" stroke-width="0.5" stroke-linecap="round" />
-          <line x1="-0.7" y1="0.7" x2="0.7" y2="-0.7" stroke="#FFD700" stroke-width="0.5" stroke-linecap="round" />
-          <animateTransform attributeName="transform" type="rotate" values="0;89;248" keyTimes="0;0.5;1" dur="1.42s" repeatCount="indefinite" begin="2.49s" />
-        </g>
-      </g>
-    
-        <circle cx="2.6" cy="10.6" r="0.6" fill="#FFD700" opacity="0" class="arya-tail-sparkle">
-          <animate attributeName="opacity" values="0;0.94;0.35;0.82;0" keyTimes="0;0.18;0.42;0.68;1" dur="2.35s" repeatCount="indefinite" begin="1.44s" />
-          <animate attributeName="r" values="0.6;1.4;0.5;0.2" keyTimes="0;0.3;0.62;1" dur="2.35s" repeatCount="indefinite" begin="1.44s" />
-          <animateTransform attributeName="transform" type="translate" values="0,0; -6.1,8.8; -12.4,17.5" keyTimes="0;0.4;1" dur="2.35s" repeatCount="indefinite" begin="1.44s" />
+        <circle cx="-2.1" cy="10.5" r="0.4" fill="#FFD700" opacity="0" class="arya-tail-sparkle">
+          <animate attributeName="opacity" values="0;0.91;0.15;0.56;0" keyTimes="0;0.18;0.42;0.68;1" dur="1.98s" repeatCount="indefinite" begin="2.59s" />
+          <animate attributeName="r" values="0.4;1.5;0.3;0.2" keyTimes="0;0.3;0.62;1" dur="1.98s" repeatCount="indefinite" begin="2.59s" />
+          <animateTransform attributeName="transform" type="translate" values="0,0; -1.2,4.2; -2.4,9.9" keyTimes="0;0.4;1" dur="1.98s" repeatCount="indefinite" begin="2.59s" />
         </circle>
       
-        <circle cx="-2.9" cy="10.7" r="0.4" fill="#FFD700" opacity="0" class="arya-tail-sparkle">
-          <animate attributeName="opacity" values="0;0.76;0.11;0.52;0" keyTimes="0;0.18;0.42;0.68;1" dur="2.85s" repeatCount="indefinite" begin="1.31s" />
-          <animate attributeName="r" values="0.4;1.2;0.3;0.2" keyTimes="0;0.3;0.62;1" dur="2.85s" repeatCount="indefinite" begin="1.31s" />
-          <animateTransform attributeName="transform" type="translate" values="0,0; -3.7,4.8; -13.7,10.3" keyTimes="0;0.4;1" dur="2.85s" repeatCount="indefinite" begin="1.31s" />
-        </circle>
-      
-        <circle cx="-0.5" cy="10.4" r="0.7" fill="#FFD700" opacity="0" class="arya-tail-sparkle">
-          <animate attributeName="opacity" values="0;0.74;0.21;0.47;0" keyTimes="0;0.18;0.42;0.68;1" dur="3.22s" repeatCount="indefinite" begin="2.99s" />
-          <animate attributeName="r" values="0.7;1.5;0.6;0.2" keyTimes="0;0.3;0.62;1" dur="3.22s" repeatCount="indefinite" begin="2.99s" />
-          <animateTransform attributeName="transform" type="translate" values="0,0; -5.1,8.1; -11.9,17.8" keyTimes="0;0.4;1" dur="3.22s" repeatCount="indefinite" begin="2.99s" />
-        </circle>
-      
-        <circle cx="0.2" cy="11.9" r="0.6" fill="#FFD700" opacity="0" class="arya-tail-sparkle">
-          <animate attributeName="opacity" values="0;0.81;0.24;0.82;0" keyTimes="0;0.18;0.42;0.68;1" dur="2.14s" repeatCount="indefinite" begin="2.16s" />
-          <animate attributeName="r" values="0.6;1.9;0.5;0.2" keyTimes="0;0.3;0.62;1" dur="2.14s" repeatCount="indefinite" begin="2.16s" />
-          <animateTransform attributeName="transform" type="translate" values="0,0; -2.7,9.6; -9.3,25.6" keyTimes="0;0.4;1" dur="2.14s" repeatCount="indefinite" begin="2.16s" />
+        <circle cx="0.7" cy="9.8" r="0.4" fill="#FFD700" opacity="0" class="arya-tail-sparkle">
+          <animate attributeName="opacity" values="0;0.96;0.17;0.52;0" keyTimes="0;0.18;0.42;0.68;1" dur="3.31s" repeatCount="indefinite" begin="2.24s" />
+          <animate attributeName="r" values="0.4;1.9;0.3;0.2" keyTimes="0;0.3;0.62;1" dur="3.31s" repeatCount="indefinite" begin="2.24s" />
+          <animateTransform attributeName="transform" type="translate" values="0,0; 1.3,9.5; 4.9,22.2" keyTimes="0;0.4;1" dur="3.31s" repeatCount="indefinite" begin="2.24s" />
         </circle>
       </g>
         </g>
